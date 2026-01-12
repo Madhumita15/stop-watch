@@ -82,11 +82,7 @@ const StopWatch = () => {
 
           <button
             onClick={handleReset}
-            className={`bg-red-400 p-3 flex items-center justify-center rounded-full hover:bg-red-500 hover:shadow-md hover:shadow-red-400 focus:ring-2 focus:outline-none focus:ring-white  ${
-              (change && hour !== 0) || minute !== 0 || second !== 0
-                ? "block"
-                : "hidden"
-            } `}
+            className={`bg-red-400 p-3 flex items-center justify-center rounded-full hover:bg-red-500 hover:shadow-md hover:shadow-red-400 focus:ring-2 focus:outline-none focus:ring-white`}
           >
             <TimerReset className="text-white size-8 " />
           </button>
